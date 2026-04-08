@@ -1,0 +1,104 @@
+[19:50:54.743] [INFO] [36mInitializing Storybook[39m
+[19:50:55.259] [DEBUG] Getting package.json info for E:/Projects/Dystopia-UI/package.json...
+[19:50:55.260] [DEBUG] Getting CLI versions from NPM for storybook...
+[19:50:55.260] [DEBUG] Executing command: npm info storybook version
+[19:50:57.869] [INFO] Adding Storybook version 10.2.8 to your project
+[19:50:57.872] [DEBUG] Project type detected: react
+[19:50:57.872] [DEBUG] Using cached package.json for E:\Projects\Dystopia-UI\package.json...
+[19:50:57.874] [DEBUG] Using cached package.json for E:\Projects\Dystopia-UI\package.json...
+[19:51:28.083] [PROMPT] We were not able to detect the right builder for your project. Please select one: {"choice":"vite"}
+[19:51:28.083] [INFO] Framework detected: react-vite
+[19:51:28.084] [DEBUG] Getting installed version for vitest...
+[19:51:28.085] [DEBUG] Executing command: npm ls --json --depth=99 2>NUL
+[19:51:29.043] [DEBUG] Executing command: npm ls --json --depth=0 2>NUL
+[19:51:29.994] [DEBUG] Error finding installations for vitest: ExecaError: Command failed with exit code 1: npm.cmd ls --json "--depth=0" "2>NUL"
+
+npm error code EINVALIDTAGNAME
+npm error Invalid tag name "2>NUL" of package "2>NUL": Tags may not have any characters that encodeURIComponent encodes.
+npm error A complete log of this run can be found in: C:\Users\Dystopia\AppData\Local\npm-cache\_logs\2026-02-09T16_21_29_343Z-debug-0.log
+
+{
+  "error": {
+    "code": "EINVALIDTAGNAME",
+    "summary": "Invalid tag name \"2>NUL\" of package \"2>NUL\": Tags may not have any characters that encodeURIComponent encodes.",
+    "detail": ""
+  }
+}
+[19:51:29.994] [DEBUG] No installations found for vitest
+[19:51:29.994] [DEBUG] Getting installed version for msw...
+[19:51:29.994] [DEBUG] Executing command: npm ls --json --depth=99 2>NUL
+[19:51:30.969] [DEBUG] Executing command: npm ls --json --depth=0 2>NUL
+[19:51:32.017] [DEBUG] Error finding installations for msw: ExecaError: Command failed with exit code 1: npm.cmd ls --json "--depth=0" "2>NUL"
+
+npm error code EINVALIDTAGNAME
+npm error Invalid tag name "2>NUL" of package "2>NUL": Tags may not have any characters that encodeURIComponent encodes.
+npm error A complete log of this run can be found in: C:\Users\Dystopia\AppData\Local\npm-cache\_logs\2026-02-09T16_21_31_320Z-debug-0.log
+
+{
+  "error": {
+    "code": "EINVALIDTAGNAME",
+    "summary": "Invalid tag name \"2>NUL\" of package \"2>NUL\": Tags may not have any characters that encodeURIComponent encodes.",
+    "detail": ""
+  }
+}
+[19:51:32.017] [DEBUG] No installations found for msw
+[19:51:59.881] [PROMPT] New to Storybook? {"choice":true}
+[19:51:59.881] [INFO] Storybook collects completely anonymous usage telemetry. We use it to shape Storybook's roadmap and prioritize features. You can learn more, including how to opt out, at https://storybook.js.org/telemetry
+[19:52:01.226] [INFO] base-generator-task-start: Generating Storybook configuration
+[19:52:01.227] [DEBUG] Using cached package.json for E:\Projects\Dystopia-UI\package.json...
+[19:52:01.228] [DEBUG] Using cached package.json for E:\Projects\Dystopia-UI\package.json...
+[19:52:01.228] [DEBUG] Using cached package.json for E:\Projects\Dystopia-UI\package.json...
+[19:52:01.230] [DEBUG] Using cached version for storybook...
+[19:52:01.230] [DEBUG] Getting CLI versions from NPM for @storybook/react-vite...
+[19:52:01.230] [DEBUG] Executing command: npm info @storybook/react-vite version
+[19:52:01.274] [DEBUG] Getting CLI versions from NPM for @chromatic-com/storybook...
+[19:52:01.274] [DEBUG] Executing command: npm info @chromatic-com/storybook version
+[19:52:01.323] [DEBUG] Getting CLI versions from NPM for @storybook/addon-vitest...
+[19:52:01.323] [DEBUG] Executing command: npm info @storybook/addon-vitest version
+[19:52:01.364] [DEBUG] Getting CLI versions from NPM for @storybook/addon-a11y...
+[19:52:01.364] [DEBUG] Executing command: npm info @storybook/addon-a11y version
+[19:52:01.404] [DEBUG] Getting CLI versions from NPM for @storybook/addon-docs...
+[19:52:01.404] [DEBUG] Executing command: npm info @storybook/addon-docs version
+[19:52:01.458] [DEBUG] Getting CLI versions from NPM for @storybook/addon-onboarding...
+[19:52:01.458] [DEBUG] Executing command: npm info @storybook/addon-onboarding version
+[19:52:06.785] [INFO] base-generator-task: - Configuring main.ts
+[19:52:06.788] [INFO] base-generator-task: - Configuring preview.ts
+[19:52:06.790] [INFO] base-generator-task: - Adding Storybook command to package.json
+[19:52:06.791] [DEBUG] Getting package.json info for E:/Projects/Dystopia-UI/package.json...
+[19:52:06.791] [DEBUG] Using cached package.json for E:\Projects\Dystopia-UI\package.json...
+[19:52:06.791] [DEBUG] Using cached package.json for E:\Projects\Dystopia-UI\package.json...
+[19:52:06.826] [INFO] base-generator-task: - Copying framework templates
+[19:52:06.928] [DEBUG] Executing command: npm config get registry -ws=false -iwr
+[19:52:18.837] [ERROR] [38;2;241;97;97mError: Cannot find @storybook\react-vite\package.json, Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@storybook/react-vite' imported from C:\Users\Dystopia\AppData\Local\npm-cache\_npx\c98dac484ac87b2f\node_modules\storybook\dist\_node-chunks\chunk-C6KVY6VB.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:854:18)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:739:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:762:52)
+    at Object.resolve (node:internal/modules/esm/initialize_import_meta:35:25)
+    at importMetaResolve (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/storybook/dist/_node-chunks/chunk-C6KVY6VB.js:717:48)
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:13510:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async resolveUsingBranchInstall (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/storybook/dist/_node-chunks/chunk-SD77JQJM.js:5384:18)
+    at async getRendererDir (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/storybook/dist/_node-chunks/chunk-SD77JQJM.js:5406:12)
+    at async templatePath (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/storybook/dist/_node-chunks/chunk-SD77JQJM.js:5484:19)
+    at async copyTemplateFiles (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/storybook/dist/_node-chunks/chunk-SD77JQJM.js:5499:17)
+    at async baseGenerator (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/create-storybook/dist/_node-chunks/chunk-M7TYML2Y.js:1296:152)
+    at async GeneratorExecutionCommand.executeProjectGenerator (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/create-storybook/dist/_node-chunks/chunk-M7TYML2Y.js:1364:101)
+    at async GeneratorExecutionCommand.execute (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/create-storybook/dist/_node-chunks/chunk-M7TYML2Y.js:1386:27)
+    at async doInitiate (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/create-storybook/dist/_node-chunks/chunk-M7TYML2Y.js:2840:68)[39m
+    at getRendererDir (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/storybook/dist/_node-chunks/chunk-SD77JQJM.js:5410:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async templatePath (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/storybook/dist/_node-chunks/chunk-SD77JQJM.js:5484:19)
+    at async copyTemplateFiles (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/storybook/dist/_node-chunks/chunk-SD77JQJM.js:5499:17)
+    at async baseGenerator (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/create-storybook/dist/_node-chunks/chunk-M7TYML2Y.js:1296:152)
+    at async GeneratorExecutionCommand.executeProjectGenerator (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/create-storybook/dist/_node-chunks/chunk-M7TYML2Y.js:1364:101)
+    at async GeneratorExecutionCommand.execute (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/create-storybook/dist/_node-chunks/chunk-M7TYML2Y.js:1386:27)
+    at async doInitiate (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/create-storybook/dist/_node-chunks/chunk-M7TYML2Y.js:2840:68)
+    at async file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/create-storybook/dist/_node-chunks/chunk-M7TYML2Y.js:2882:20
+    at async withTelemetry (file:///C:/Users/Dystopia/AppData/Local/npm-cache/_npx/c98dac484ac87b2f/node_modules/storybook/dist/_node-chunks/chunk-KIOKJLL5.js:218:12)

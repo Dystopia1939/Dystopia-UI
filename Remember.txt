@@ -1,0 +1,5 @@
+npm run storybook  --- > to test my components
+
+npm version patch  --- > to change version of library(later see major and minor)
+npm run build  --- > create a file for export
+npm publish --- > will publish library with new version
