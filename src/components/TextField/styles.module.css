@@ -1,49 +1,132 @@
+:root {
+  --field-primary: #007bff;
+  --field-border: #ccc;
+  --field-error: #dc3545;
+  --field-bg: white;
+  --transition: 0.2s ease;
+}
+
 .root {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-}
-
-.fullWidth {
+  gap: 0.25rem;
   width: 100%;
 }
 
-.label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  color: #333;
+.fullWidth { width: 100%; }
+
+/* --- Container & Input --- */
+.container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 0.0625rem solid var(--field-border);
+  border-radius: 0.25rem;
+  background: var(--field-bg);
+  transition: border-color var(--transition), box-shadow var(--transition);
+  min-height: 3.5rem; /* ~56rem */
+}
+
+.container.focused {
+  border-color: var(--field-primary);
+  box-shadow: 0 0 0 0.0625rem var(--field-primary);
+}
+
+.inputWrapper {
+  position: relative;
+  flex: 1;
+  display: flex;
+  height: 100%;
 }
 
 .input {
-  padding: 0.75rem;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  font-size: 1rem;
-  font-family: inherit;
-}
-
-.input:focus {
+  width: 100%;
+  border: none;
   outline: none;
-  border-color: #1976d2;
-  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.1);
+  background: transparent;
+  font-size: 1rem;
+  padding: 1rem 0.75rem;
+  color: #333;
 }
 
-.input:disabled {
-  background-color: #f5f5f5;
-  color: #999;
-  cursor: not-allowed;
+/* --- Floating Label --- */
+.label {
+  position: absolute;
+  left: 0.75rem;
+  top: 1.75rem;
+  transform: translateY(-50%);
+  transition: all var(--transition);
+  pointer-events: none;
+  color: #888;
+  font-size: 1rem;
+  white-space: nowrap;
 }
 
-.input.error {
-  border-color: #d32f2f;
+/* Float State: Sit on the border */
+.input:focus + .label,
+.input:not(:placeholder-shown) + .label,
+.label.shrunk {
+  top: 0;
+  left: 0.5rem;
+  transform: translateY(-50%) scale(0.85);
+  background-color: var(--field-bg);
+  padding: 0 0.25rem;
+  color: var(--field-primary);
+  font-weight: 600;
+}
+
+/* --- Footer (Helper & Counter) --- */
+.footer {
+  display: flex;
+  justify-content: space-between; /* Pushes counter to the right */
+  align-items: flex-start;
+  padding: 0 0.25rem;
+  min-height: 1.25rem; /* Prevents layout jump when text appears */
+  margin-top: 0.25rem;
 }
 
 .helperText {
-  font-size: 0.75rem;
-  color: #666;
   margin: 0;
+  font-size: 0.75rem;
+  /* Use the CSS variable passed from React, fallback to grey */
+  color: var(--helper-color, #666); 
+  flex: 1;
 }
 
-.errorText {
-  color: #d32f2f;
+.counter {
+  font-size: 0.75rem;
+  color: #999;
+  margin-left: auto; /* Ensures it stays right even if helperText is missing */
+}
+
+/* --- States & Adornments --- */
+.error.container { border-color: var(--field-error); }
+.error .label { color: var(--field-error); }
+.errorText { color: var(--field-error); }
+
+
+.adornment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.5rem;
+  color: #666;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding-right: 0.5rem;
+}
+
+.clearButton, .toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
